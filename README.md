@@ -1,4 +1,4 @@
-### Wagner Gustavo R. B.
+### Wagner Gustavo Ribeiro Batista
 
 **Cursando Ensino Médio Técnico em Desenvolvimento de Sistemas (3/3)**
 
